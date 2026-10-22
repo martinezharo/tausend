@@ -9,11 +9,13 @@
   "exports": {
     ".": "./src/index.ts"
   },
-  "files": ["src"],
+  "files": [
+    "src"
+  ],
   "scripts": {
     "test": "node --test \"src/**/*.test.ts\""
   },
   "dependencies": {
-    "ts-fsrs": "^5.2.0"
+    "ts-fsrs": "^5.4.2"
   }
 }
